@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    margin: 0;
+    min-height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ffe4ec, #fff7fb);
+    color: #222;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.card {
+    width: 100%;
+    max-width: 750px;
+    background: white;
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    text-align: center;
+    font-size: 2rem;
+}
+
+h2 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.subtitle {
+    text-align: center;
+    color: #555;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.info-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.info-box {
+    flex: 1;
+    min-width: 180px;
+    background: #fff0f5;
+    border: 1px solid #ffd3e1;
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.label {
+    display: block;
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 6px;
+}
+
+.value {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.text-section {
+    margin-bottom: 16px;
+}
+
+.sample-text {
+    background: #f7f7f7;
+    border-left: 5px solid #ff7eb3;
+    padding: 16px;
+    border-radius: 12px;
+    line-height: 1.7;
+}
+
+.typing-box {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    resize: vertical;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.typing-box:focus {
+    border-color: #ff7eb3;
+}
+
+.feedback {
+    margin-top: 12px;
+    min-height: 24px;
+    font-weight: 500;
+}
+
+.feedback.correct {
+    color: green;
+}
+
+.feedback.incorrect {
+    color: crimson;
+}
+
+.result-box {
+    margin-top: 20px;
+    background: #fdf1f7;
+    border: 1px solid #ffc7da;
+    border-radius: 14px;
+    padding: 18px;
+}
+
+.reset-button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    background: #ff5c9a;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.reset-button:hover {
+    background: #e14e88;
+}
